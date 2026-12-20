@@ -42,5 +42,5 @@ if data.endswith(b"\n"):
     if data.endswith(b"\r"):
         data = data[:-1]
 result = encode(data) if data else ""
-with open("/output/" + name[:-3] + ".out", "w") as f:
+with open("/output/" + name.rsplit(".", 1)[0] + ".out", "w") as f:
     f.write(result)
